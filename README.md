@@ -132,7 +132,7 @@ then the system should calculate the applicable fine.
 # US-5:
 Given librarian is logged into the system.
 when librarian searches for a book.
-then the system should display the book's availability status.
+then the system should display the book's availability status
 
 
 
